@@ -13,11 +13,11 @@ Highlights:
   are alternative approaches to take X-Forwarded-For into correct
   consideration.
 
-* Added support for mime type application/soap+xml (as defined in RFC 3902)
+* Added support for mime type application/soap+xml (as defined in RFC 3902).
   This also means that you need to update the ModSecurity recommended rule
   200000 if you make use of the XML request body processor:
-  `SecRule REQUEST_HEADERS:Content-Type "(?:application(?:/soap\+|/)|text/)xml" \
-      "id:'200000',phase:1,t:none,t:lowercase,pass,nolog,ctl:requestBodyProcessor=XML"`
+  SecRule REQUEST_HEADERS:Content-Type "(?:application(?:/soap\\+|/)|text/)xml" \
+      "id:'200000',phase:1,t:none,t:lowercase,pass,nolog,ctl:requestBodyProcessor=XML"
 * Reduced FPs in rules 920120, 932140, 941100, 941120, 942190, 942360, 942410
 * Extended 931000 with scheme "file" to fix false negative
 * Fixed bug in 931150 and moved rule to PL2
