@@ -25,7 +25,8 @@ Highlights:
 * Reduced FPs via Wordpress Rule Exclusions
 
 This release incorporates pull requests from 11 different people. The project is very
-happy list Franziska Bühler and Christoph Hansen as new CRS committers.
+happy to list Franziska Bühler and Christoph Hansen as new CRS committers in the
+CONTRIBUTORS file.
 
 In line with the new release policy, the releases in the 3.0 release line
 are not adding new detection rules or new features. Instead, they are meant as
