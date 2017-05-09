@@ -16,8 +16,8 @@ Highlights:
 * Added support for mime type application/soap+xml (as defined in RFC 3902)
   This also means that you need to update the ModSecurity recommended rule
   200000 if you make use of the XML request body processor:
-  SecRule REQUEST_HEADERS:Content-Type "(?:application(?:/soap\+|/)|text/)xml" \
-      "id:'200000',phase:1,t:none,t:lowercase,pass,nolog,ctl:requestBodyProcessor=XML"
+  `SecRule REQUEST_HEADERS:Content-Type "(?:application(?:/soap\+|/)|text/)xml" \
+      "id:'200000',phase:1,t:none,t:lowercase,pass,nolog,ctl:requestBodyProcessor=XML"`
 * Reduced FPs in rules 920120, 932140, 941100, 941120, 942190, 942360, 942410
 * Extended 931000 with scheme "file" to fix false negative
 * Fixed bug in 931150 and moved rule to PL2
@@ -35,9 +35,9 @@ maintenance releases reducing false positives, false negatives and fixing bugs.
 Ideally you should be able to update your 3.0.0 rules with the new 3.0.1 rules
 without experiencing any problems. However, be aware that the addition of the
 application/soap+xml content type demands an update of the ModSecurity project
-recommended rule 200,000. And if you run your ModSecurity behind a proxy that
+recommended rule 200000. And if you run your ModSecurity behind a proxy that
 sets the X-Forwarded-For header, your IP collection will probably fail to work
-properly. You may want to look into mod_remoteip or a similar means to fill
+properly. You may want to look into mod_remoteip or similar means to fill
 the variable REMOTE_ADDR correctly.
 
 For a complete list of the changes in this release, see the CHANGES
