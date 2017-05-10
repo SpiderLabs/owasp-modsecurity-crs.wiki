@@ -2,7 +2,7 @@
 
 * Update CHANGES File
 * Update copyright in all the files if there is a new year
-* Update CRS version in crs-setup.conf.example and rules/REQUEST-901-INITIALIZATION.conf 
+* Update CRS version in crs-setup.conf.example (tx.crs_setup_version) and rules/REQUEST-901-INITIALIZATION.conf (SecComponentSignature)
 * Finish release message
 * Send release message to crs mailinglist 
 * Crosspost release message to modsec mailinglist
