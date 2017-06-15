@@ -3,6 +3,7 @@
 * Update CHANGES File
 * Update copyright in all the files if there is a new year
 * Update CRS version in crs-setup.conf.example (tx.crs_setup_version) and rules/REQUEST-901-INITIALIZATION.conf (SecComponentSignature)
+* Update CRS version in all rules, e.g. `ver:'OWASP_CRS/3.0.0'`
 * Update all copyright for new versions 
 ```
 grep -rl "OWASP ModSecurity Core Rule Set ver\.3\.0\.0" owasp-modsecurity-crs/ | xargs sed -i s@"OWASP ModSecurity Core Rule Set ver\.3\.0\.0"@"OWASP ModSecurity Core Rule Set ver\.3\.0\.2"@g
