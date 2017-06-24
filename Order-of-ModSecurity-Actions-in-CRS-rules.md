@@ -6,7 +6,7 @@ phase
 disruptive-action (pass,block,deny)
 status
 capture
-t:xxx
+t:xxx (all the transformations in the order they are applied)
 log
 nolog
 auditlog
