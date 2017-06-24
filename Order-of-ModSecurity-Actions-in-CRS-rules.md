@@ -3,7 +3,7 @@ This is the order of ModSecurity actions used in the ModSecurity Handbook, 2nd e
 ```
 id
 phase
-disruptive-action
+disruptive-action (pass,block,deny)
 status
 capture
 t:xxx
