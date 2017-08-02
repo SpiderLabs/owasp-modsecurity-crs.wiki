@@ -1,6 +1,7 @@
 # Step by Step Guide Through CRS release
 
 * Update `CHANGES` File
+* Check for new contributors since last version `CONTRIBUTORS.md` (e.g. `git shortlog v3.0.1..v3.0/dev`)
 * Update copyright in all the files if there is a new year
 * Update CRS version in `crs-setup.conf.example` (tx.crs_setup_version) and `rules/REQUEST-901-INITIALIZATION.conf` (SecComponentSignature)
 * Update CRS version in all rules, e.g. `ver:'OWASP_CRS/3.0.0'`
