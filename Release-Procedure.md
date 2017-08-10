@@ -15,6 +15,7 @@ grep -rl "OWASP ModSecurity Core Rule Set ver\.3\.0\.0" owasp-modsecurity-crs/ |
 * Finish release message
 * Send release message to crs mailinglist 
 * Crosspost release message to modsec mailinglist
-* Tweet about release with ModSecurity twitter account
-* Update website with new version
+* Update CRS homepage with new version and release date
 * Update OWASP project page with new version
+* Write blog post on CRS site
+* Tweet about release with ModSecurity twitter account
