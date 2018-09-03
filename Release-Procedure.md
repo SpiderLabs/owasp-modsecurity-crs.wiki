@@ -1,5 +1,7 @@
 # Step by Step Guide Through CRS release
 
+## Preparation
+
 * Update `CHANGES` File
 * Add new contributors to `CONTRIBUTORS.md` (e.g. `git shortlog -s v3.0.1..v3.0/dev`)
 * Update copyright in all the files if there is a new year
@@ -12,6 +14,9 @@ grep -rl "OWASP ModSecurity Core Rule Set ver\.3\.0\.0" owasp-modsecurity-crs/ |
 * Merge dev to master tree
 * Run tests. Make sure that a vanilla request does not trigger any rules due to messup (problem with 3.0.1 release)
 * Tag release
+
+## Communication
+
 * Finish release message
 * Send release message to crs mailinglist 
 * Crosspost release message to modsec mailinglist
