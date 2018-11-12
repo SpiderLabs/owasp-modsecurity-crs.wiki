@@ -5,6 +5,29 @@
 * Update `CHANGES` File
 * Add new contributors to `CONTRIBUTORS.md` (e.g. `git shortlog -s v3.0.1..v3.0/dev`)
 * Update copyright in all the files if there is a new year
+
+```
+ import os
+  excluded = ['.git']
+  directory = "owasp-modsecurity-crs/"
+  # Iterate over over all files in the directory
+  for root, dirs, files in os.walk(directory):
+      for name in files:
+          found = False
+          # if our path contains an excluded name mark it as found
+          for exclude_term in excluded:
+              if root.find(exclude_term) != -1:
+                  found = True
+          # if we have an excluded path, skip
+          if found is True:
+              continue
+          file_name = os.path.join(root, name)
+          with open(file_name, 'r') as fil:
+              filedata = fil.read()
+S>            filedata = filedata.replace('# Copyright (c) 2006-2017', '# Copyright (c) 2006-2018')
+          with open(file_name, 'w') as fil:
+              fil.write(filedata)
+```
 * Update CRS version in `crs-setup.conf.example` (tx.crs_setup_version) and `rules/REQUEST-901-INITIALIZATION.conf` (SecComponentSignature)
 * Update CRS version in all rules, e.g. `ver:'OWASP_CRS/3.0.0'`
 * Update all copyright for new versions 
