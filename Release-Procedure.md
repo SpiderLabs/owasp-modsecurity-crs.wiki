@@ -34,7 +34,6 @@ S>            filedata = filedata.replace('# Copyright (c) 2006-2017', '# Copyri
 ```
 grep -rl "OWASP ModSecurity Core Rule Set ver\.3\.0\.0" owasp-modsecurity-crs/ | xargs sed -i s@"OWASP ModSecurity Core Rule Set ver\.3\.0\.0"@"OWASP ModSecurity Core Rule Set ver\.3\.0\.2"@g
 ```
-* Merge dev to master tree
 * In case of a new release branch (e.g. `3.3/dev`), update `Dockerfile` to use the new branch
 * Run tests. Make sure that a vanilla request does not trigger any rules due to messup (problem with 3.0.1 release)
 * Tag release
