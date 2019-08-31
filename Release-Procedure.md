@@ -28,7 +28,8 @@ S>            filedata = filedata.replace('# Copyright (c) 2006-2017', '# Copyri
           with open(file_name, 'w') as fil:
               fil.write(filedata)
 ```
-* Update CRS version in `crs-setup.conf.example` (tx.crs_setup_version) and `rules/REQUEST-901-INITIALIZATION.conf` (SecComponentSignature)
+* Update CRS version in `crs-setup.conf.example` (tx.crs_setup_version) 
+* Update CRS version in `rules/REQUEST-901-INITIALIZATION.conf` (SecComponentSignature)
 * Update CRS version in all rules, e.g. `ver:'OWASP_CRS/3.0.0'`
 * Update all copyright for new versions 
 
