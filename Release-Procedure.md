@@ -51,6 +51,7 @@ grep -rl "OWASP ModSecurity Core Rule Set ver\.3\.0\.0" owasp-modsecurity-crs/ |
 * Create a new branch `v3.2/master` forked off v3.2/dev. Bug fixes will go here.
 * Create a new branch `v3.3/dev` forked off v3.2/dev. New development will continue here.
 * In case of a new release branch (e.g. `3.3/dev`), update `Dockerfile` to use the new branch
+* Send request to Trustwave to make the new branch the GitHub default branch.
 
 ## Communication
 
