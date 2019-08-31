@@ -36,12 +36,13 @@ S>            filedata = filedata.replace('# Copyright (c) 2006-2017', '# Copyri
 grep -rl "OWASP ModSecurity Core Rule Set ver\.3\.0\.0" owasp-modsecurity-crs/ | xargs sed -i s@"OWASP ModSecurity Core Rule Set ver\.3\.0\.0"@"OWASP ModSecurity Core Rule Set ver\.3\.0\.2"@g
 ```
 
+* Run tests. Make sure that a vanilla request does not trigger any rules due to messup (problem with 3.0.1 release)
+
 ## Release (RC or final)
 
-* Run tests. Make sure that a vanilla request does not trigger any rules due to messup (problem with 3.0.1 release)
 * [Create a new release draft](https://github.com/SpiderLabs/owasp-modsecurity-crs/releases/new). Use format `v3.2.0-rc1` for a release candidate or `v3.2.0` for final; always use three digits.
-** Release title: This is the OWASP ModSecurity Core Rule Set version 3.2 RC1
-** In case of a RC, enable the 'pre-release' checkbox.
+* Release title: This is the OWASP ModSecurity Core Rule Set version 3.2 RC1
+* In case of a RC, enable the 'pre-release' checkbox.
 * Press Publish on the release; GitHub will automatically create .tar.gz and .zip files of the source and add it to the release.
 
 ## New branch
