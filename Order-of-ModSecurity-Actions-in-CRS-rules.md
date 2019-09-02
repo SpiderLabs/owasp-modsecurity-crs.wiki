@@ -1,12 +1,12 @@
-This is the order of ModSecurity actions used in the ModSecurity Handbook, 2nd edition:
+This is the recommended order of ModSecurity actions:
 
 ```
 id
 phase
-disruptive-action (pass,block,deny)
+pass | block | deny | drop | allow | proxy | redirect
 status
 capture
-t:xxx (all the transformations in the order they are applied)
+t:xxx
 log
 nolog
 auditlog
@@ -19,11 +19,16 @@ sanitiseRequestHeader
 sanitiseMatched
 sanitiseMatchedBytes
 ctl
+ver
+severity
+multiMatch
+initcol
 setenv
 setvar
+expirevar
 chain
 skip
 skipAfter
 ```
 
-The cleanup of the rules is happening for 3.1-dev and tied to issue 808: https://github.com/SpiderLabs/owasp-modsecurity-crs/issues/808
+The cleanup of the rules is happening for 3.2-dev and tied to issue 1532: https://github.com/SpiderLabs/owasp-modsecurity-crs/issues/1532
