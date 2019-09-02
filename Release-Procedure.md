@@ -41,8 +41,10 @@ grep -rl "OWASP ModSecurity Core Rule Set ver\.3\.0\.0" owasp-modsecurity-crs/ |
 
 ## Release (RC or final)
 
-* [Create a new release draft](https://github.com/SpiderLabs/owasp-modsecurity-crs/releases/new). Use format `v3.2.0-rc1` for a release candidate or `v3.2.0` for final; always use three digits.
-* Release title: This is the OWASP ModSecurity Core Rule Set version 3.2 RC1
+* [Create a new release draft](https://github.com/SpiderLabs/owasp-modsecurity-crs/releases/new). 
+* Tag: Use format `v3.2.0-rc1` for a release candidate or `v3.2.0` for final; always use three digits.
+* Release title: v3.2.0-rc1
+* Write: This is the OWASP ModSecurity Core Rule Set version 3.2 RC1
 * In case of a RC, enable the 'pre-release' checkbox.
 * Press Publish on the release; GitHub will automatically create .tar.gz and .zip files of the source and add it to the release.
 
