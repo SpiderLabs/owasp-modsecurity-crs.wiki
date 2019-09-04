@@ -3,7 +3,7 @@ This is the recommended order of ModSecurity actions:
 ```
 id
 phase
-pass | block | deny | drop | allow | proxy | redirect
+allow | block | deny | drop | pass | proxy | redirect
 status
 capture
 t:xxx
