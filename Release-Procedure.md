@@ -59,13 +59,13 @@ grep -rl "OWASP ModSecurity Core Rule Set ver\.3\.0\.0" owasp-modsecurity-crs/ |
 ## Communication
 
 * Finish release message
-* Send release message to crs mailinglist 
-* Crosspost release message to modsec mailinglist
 * Post to OWASP slack channel
-* Make sure release is mentioned in monthly OWASP connector
+* Send release message to crs mailinglist - modsecurity-core-rule-set-project@owasp.org
+* Crosspost release message to modsec mailinglist - mod-security-users@lists.sourceforge.net
 * Update CRS homepage with new version and release date
 * Update CRS installation page (versions, zip, tar.gz, CHANGES, INSTALL, KNOWN_BUGS)
 * Update OWASP project page with new version (Folini 2019-06-27: version no longer mentioned on OWASP project page)
 * Publish blog post on CRS site
 * Announce blog post on twitter with CoreRuleSet twitter account
 * Ask Trustwave to tweet about release with ModSecurity twitter account
+* Make sure release is mentioned in monthly OWASP connector
