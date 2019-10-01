@@ -47,7 +47,6 @@ grep -rl "OWASP ModSecurity Core Rule Set ver\.3\.0\.0" owasp-modsecurity-crs/ |
 * Write: This is the OWASP ModSecurity Core Rule Set version 3.2 RC1
 * In case of a RC, enable the 'pre-release' checkbox.
 * Press Publish on the release; GitHub will automatically create .tar.gz and .zip files of the source and add it to the release.
-* In case of final release, edit https://coreruleset.org/installation/ and update the SHA's
 
 ## New branch
 
@@ -64,8 +63,7 @@ grep -rl "OWASP ModSecurity Core Rule Set ver\.3\.0\.0" owasp-modsecurity-crs/ |
 * Send release message to crs mailinglist - modsecurity-core-rule-set-project@owasp.org
 * Crosspost release message to modsec mailinglist - mod-security-users@lists.sourceforge.net
 * Update CRS homepage with new version and release date
-* Update CRS installation page (versions, zip, tar.gz, CHANGES, INSTALL, KNOWN_BUGS)
-* Update OWASP project page with new version (Folini 2019-06-27: version no longer mentioned on OWASP project page)
+* Update CRS installation page (versions, zip, tar.gz, SHA sums, CHANGES, INSTALL, KNOWN_BUGS)
 * Publish blog post on CRS site
 * Announce blog post on twitter with CoreRuleSet twitter account
 * Ask Trustwave to tweet about release with ModSecurity twitter account
